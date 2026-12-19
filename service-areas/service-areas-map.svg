@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 440" fill="none" role="img" aria-label="Abstract map showing Multan and nearby South Punjab towns served online by RankPro SEO">
+  <!-- Outer Card -->
+  <rect x="0.5" y="0.5" width="539" height="439" rx="20" fill="#141414" stroke="#262626"/>
+
+  <!-- Subtle Concentric Coverage Rings -->
+  <circle cx="270" cy="215" r="172" fill="#FF6B00" fill-opacity="0.03" stroke="#262626" stroke-dasharray="4 6"/>
+  <circle cx="270" cy="215" r="120" fill="#FF6B00" fill-opacity="0.06" stroke="#FF6B00" stroke-opacity="0.22"/>
+  <circle cx="270" cy="215" r="68" fill="#FF6B00" fill-opacity="0.10" stroke="#FF6B00" stroke-opacity="0.38"/>
+
+  <!-- Connecting Rays from Multan Hub -->
+  <g stroke="#FF6B00" stroke-opacity="0.45" stroke-width="1.4">
+    <path d="M270 215L146 138"/>
+    <path d="M270 215L388 122"/>
+    <path d="M270 215L428 214"/>
+    <path d="M270 215L378 308"/>
+    <path d="M270 215L268 334"/>
+    <path d="M270 215L156 300"/>
+    <path d="M270 215L108 218"/>
+  </g>
+
+  <!-- Surrounding Town Pills -->
+  <g font-family="'Plus Jakarta Sans', Inter, system-ui, sans-serif" font-size="11.5" font-weight="700" text-anchor="middle">
+    <!-- Top Left: Muzaffargarh -->
+    <rect x="82" y="122" width="122" height="30" rx="15" fill="#0A0A0A" stroke="#262626"/>
+    <circle cx="98" cy="137" r="4" fill="#FF6B00"/>
+    <text x="150" y="141" fill="#FFFFFF">Muzaffargarh</text>
+
+    <!-- Top Right: Khanewal -->
+    <rect x="336" y="106" width="104" height="30" rx="15" fill="#0A0A0A" stroke="#262626"/>
+    <circle cx="352" cy="121" r="4" fill="#FF6B00"/>
+    <text x="394" y="125" fill="#FFFFFF">Khanewal</text>
+
+    <!-- Right: Vehari -->
+    <rect x="384" y="199" width="88" height="30" rx="15" fill="#0A0A0A" stroke="#262626"/>
+    <circle cx="400" cy="214" r="4" fill="#FF6B00"/>
+    <text x="434" y="218" fill="#FFFFFF">Vehari</text>
+
+    <!-- Bottom Right: Lodhran -->
+    <rect x="330" y="292" width="96" height="30" rx="15" fill="#0A0A0A" stroke="#262626"/>
+    <circle cx="346" cy="307" r="4" fill="#FF6B00"/>
+    <text x="384" y="311" fill="#FFFFFF">Lodhran</text>
+
+    <!-- Bottom Center: Bahawalpur -->
+    <rect x="210" y="320" width="116" height="30" rx="15" fill="#0A0A0A" stroke="#262626"/>
+    <circle cx="226" cy="335" r="4" fill="#FF6B00"/>
+    <text x="274" y="339" fill="#FFFFFF">Bahawalpur</text>
+
+    <!-- Bottom Left: Shujabad -->
+    <rect x="102" y="284" width="102" height="30" rx="15" fill="#0A0A0A" stroke="#262626"/>
+    <circle cx="118" cy="299" r="4" fill="#FF6B00"/>
+    <text x="159" y="303" fill="#FFFFFF">Shujabad</text>
+
+    <!-- Left: DG Khan -->
+    <rect x="52" y="203" width="112" height="30" rx="15" fill="#0A0A0A" stroke="#262626"/>
+    <circle cx="68" cy="218" r="4" fill="#FF6B00"/>
+    <text x="114" y="222" fill="#FFFFFF">DG Khan</text>
+  </g>
+
+  <!-- Central Multan Pin -->
+  <g transform="translate(238, 162)">
+    <path d="M32 3C18.193 3 7 14.193 7 28c0 16.4 20.6 31.3 23.6 33.4a2.4 2.4 0 0 0 2.8 0C36.4 59.3 57 44.4 57 28 57 14.193 45.807 3 32 3Z" fill="#FF6B00"/>
+    <circle cx="32" cy="28" r="10.5" fill="#FFFFFF"/>
+  </g>
+  <rect x="224" y="232" width="92" height="28" rx="14" fill="#0A0A0A" stroke="#FF6B00" stroke-width="1.5"/>
+  <text x="270" y="250" text-anchor="middle" fill="#FFFFFF" font-family="'Plus Jakarta Sans', Inter, system-ui, sans-serif" font-size="12" font-weight="800" letter-spacing="0.03em">MULTAN</text>
+
+  <!-- Top Header Badge -->
+  <rect x="24" y="24" width="492" height="44" rx="12" fill="#0A0A0A" stroke="#262626"/>
+  <text x="44" y="51" fill="#FFFFFF" font-family="'Plus Jakarta Sans', Inter, system-ui, sans-serif" font-size="14" font-weight="800">South Punjab Service Areas</text>
+  <rect x="382" y="33" width="118" height="26" rx="13" fill="#FF6B00"/>
+  <text x="441" y="50" text-anchor="middle" fill="#FFFFFF" font-family="'Plus Jakarta Sans', Inter, system-ui, sans-serif" font-size="10.5" font-weight="800" letter-spacing="0.04em">20 TOWNS</text>
+
+  <!-- Bottom Highlight Strip -->
+  <rect x="24" y="384" width="492" height="32" rx="16" fill="#FF6B00" fill-opacity="0.10" stroke="#FF6B00" stroke-opacity="0.35"/>
+  <text x="270" y="404" text-anchor="middle" fill="#FF6B00" font-family="'Plus Jakarta Sans', Inter, system-ui, sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.03em">ALL WORK DONE ONLINE · REPORTS ON WHATSAPP</text>
+</svg>

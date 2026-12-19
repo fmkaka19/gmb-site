@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 440" fill="none" role="img" aria-label="Plain-English SEO audit report showing website and Google profile checks with fixes listed in order of importance">
+  <!-- Outer Card -->
+  <rect x="0.5" y="0.5" width="539" height="439" rx="20" fill="#141414" stroke="#262626"/>
+
+  <!-- Report Header -->
+  <rect x="24" y="24" width="492" height="86" rx="14" fill="#0A0A0A" stroke="#262626"/>
+  <rect x="44" y="43" width="48" height="48" rx="12" fill="#FF6B00" fill-opacity="0.14" stroke="#FF6B00" stroke-opacity="0.45"/>
+  <g stroke="#FF6B00" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M62 56h12a2 2 0 0 1 2 2v18a2 2 0 0 1-2 2H62a2 2 0 0 1-2-2V58a2 2 0 0 1 2-2Z"/>
+    <path d="M64 63h8M64 68h8M64 73h5"/>
+  </g>
+  <text x="108" y="63" fill="#FFFFFF" font-family="'Plus Jakarta Sans', Inter, system-ui, sans-serif" font-size="18" font-weight="800">SEO Audit Report</text>
+  <text x="108" y="84" fill="#B3B3B3" font-family="'Plus Jakarta Sans', Inter, system-ui, sans-serif" font-size="13" font-weight="500">Website &amp; Google Profile · Fixes in Order</text>
+  <rect x="386" y="52" width="110" height="30" rx="15" fill="#FF6B00"/>
+  <text x="441" y="71" text-anchor="middle" fill="#FFFFFF" font-family="'Plus Jakarta Sans', Inter, system-ui, sans-serif" font-size="11" font-weight="800" letter-spacing="0.04em">PLAIN WORDS</text>
+
+  <!-- Priority Check Rows -->
+  <g font-family="'Plus Jakarta Sans', Inter, system-ui, sans-serif">
+    <!-- Row 1 -->
+    <rect x="24" y="128" width="492" height="54" rx="12" fill="#0A0A0A" stroke="#FF6B00" stroke-width="1.2"/>
+    <circle cx="52" cy="155" r="13" fill="#FF6B00"/>
+    <text x="52" y="160" text-anchor="middle" fill="#FFFFFF" font-size="12" font-weight="800">1</text>
+    <text x="78" y="152" fill="#FFFFFF" font-size="14" font-weight="700">Indexing &amp; Sitemap Check</text>
+    <text x="78" y="169" fill="#B3B3B3" font-size="11.5" font-weight="500">Make sure Google can find your pages</text>
+    <text x="494" y="159" text-anchor="end" fill="#FF6B00" font-size="11" font-weight="800" letter-spacing="0.04em">FIX FIRST</text>
+
+    <!-- Row 2 -->
+    <rect x="24" y="192" width="492" height="54" rx="12" fill="#0A0A0A" stroke="#262626"/>
+    <circle cx="52" cy="219" r="13" fill="#FF6B00" fill-opacity="0.18" stroke="#FF6B00" stroke-width="1.2"/>
+    <text x="52" y="224" text-anchor="middle" fill="#FF6B00" font-size="12" font-weight="800">2</text>
+    <text x="78" y="216" fill="#FFFFFF" font-size="14" font-weight="700">Page Titles, Headings &amp; Content</text>
+    <text x="78" y="233" fill="#B3B3B3" font-size="11.5" font-weight="500">Clear titles that match what people search</text>
+    <text x="494" y="223" text-anchor="end" fill="#B3B3B3" font-size="11" font-weight="700" letter-spacing="0.04em">STEP 2</text>
+
+    <!-- Row 3 -->
+    <rect x="24" y="256" width="492" height="54" rx="12" fill="#0A0A0A" stroke="#262626"/>
+    <circle cx="52" cy="283" r="13" fill="#FF6B00" fill-opacity="0.18" stroke="#FF6B00" stroke-width="1.2"/>
+    <text x="52" y="288" text-anchor="middle" fill="#FF6B00" font-size="12" font-weight="800">3</text>
+    <text x="78" y="280" fill="#FFFFFF" font-size="14" font-weight="700">Speed, Mobile &amp; Broken Links</text>
+    <text x="78" y="297" fill="#B3B3B3" font-size="11.5" font-weight="500">Find technical errors slowing down visitors</text>
+    <text x="494" y="287" text-anchor="end" fill="#B3B3B3" font-size="11" font-weight="700" letter-spacing="0.04em">STEP 3</text>
+
+    <!-- Row 4 -->
+    <rect x="24" y="320" width="492" height="54" rx="12" fill="#0A0A0A" stroke="#262626"/>
+    <circle cx="52" cy="347" r="13" fill="#FF6B00" fill-opacity="0.18" stroke="#FF6B00" stroke-width="1.2"/>
+    <text x="52" y="352" text-anchor="middle" fill="#FF6B00" font-size="12" font-weight="800">4</text>
+    <text x="78" y="344" fill="#FFFFFF" font-size="14" font-weight="700">Google Business Profile Check</text>
+    <text x="78" y="361" fill="#B3B3B3" font-size="11.5" font-weight="500">Categories, services, hours &amp; photos review</text>
+    <text x="494" y="351" text-anchor="end" fill="#B3B3B3" font-size="11" font-weight="700" letter-spacing="0.04em">INCLUDED</text>
+
+    <!-- Bottom Highlight Strip -->
+    <rect x="24" y="388" width="492" height="30" rx="15" fill="#FF6B00" fill-opacity="0.10" stroke="#FF6B00" stroke-opacity="0.35"/>
+    <text x="270" y="407" text-anchor="middle" fill="#FF6B00" font-size="11.5" font-weight="700" letter-spacing="0.03em">MOST IMPORTANT PROBLEMS FIRST · NO CONFUSING JARGON</text>
+  </g>
+</svg>

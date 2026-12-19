@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 440" fill="none" role="img" aria-label="Complete Google Business Profile card showing categories, services, opening hours, photos, logo, and posts">
+  <!-- Outer Card -->
+  <rect x="0.5" y="0.5" width="539" height="439" rx="20" fill="#141414" stroke="#262626"/>
+
+  <!-- Profile Header Banner -->
+  <rect x="24" y="24" width="492" height="106" rx="14" fill="#0A0A0A" stroke="#262626"/>
+  <!-- Orange Logo Pin Badge -->
+  <rect x="44" y="47" width="60" height="60" rx="14" fill="#FF6B00" fill-opacity="0.14" stroke="#FF6B00" stroke-opacity="0.45"/>
+  <g transform="translate(56, 56) scale(0.58)">
+    <path d="M32 3C18.193 3 7 14.193 7 28c0 16.4 20.6 31.3 23.6 33.4a2.4 2.4 0 0 0 2.8 0C36.4 59.3 57 44.4 57 28 57 14.193 45.807 3 32 3Z" fill="#FF6B00"/>
+    <circle cx="32" cy="28" r="10.5" fill="#FFFFFF"/>
+  </g>
+  <text x="122" y="70" fill="#FFFFFF" font-family="'Plus Jakarta Sans', Inter, system-ui, sans-serif" font-size="18" font-weight="800">Your Business Profile</text>
+  <text x="122" y="92" fill="#B3B3B3" font-family="'Plus Jakarta Sans', Inter, system-ui, sans-serif" font-size="13" font-weight="500">Multan · Complete &amp; Ready on Google</text>
+  <rect x="406" y="61" width="90" height="30" rx="15" fill="#FF6B00"/>
+  <text x="451" y="80" text-anchor="middle" fill="#FFFFFF" font-family="'Plus Jakarta Sans', Inter, system-ui, sans-serif" font-size="11" font-weight="800" letter-spacing="0.04em">COMPLETE</text>
+
+  <!-- Checklist Rows -->
+  <g font-family="'Plus Jakarta Sans', Inter, system-ui, sans-serif">
+    <!-- Row 1 -->
+    <rect x="24" y="148" width="492" height="48" rx="12" fill="#0A0A0A" stroke="#262626"/>
+    <circle cx="52" cy="172" r="11" fill="#FF6B00" fill-opacity="0.16" stroke="#FF6B00" stroke-width="1.5"/>
+    <path d="M47 172l3.2 3.2 6.8-6.8" stroke="#FF6B00" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="76" y="177" fill="#FFFFFF" font-size="14" font-weight="700">Primary &amp; Additional Categories</text>
+    <text x="492" y="177" text-anchor="end" fill="#B3B3B3" font-size="12" font-weight="600">Updated</text>
+
+    <!-- Row 2 -->
+    <rect x="24" y="206" width="492" height="48" rx="12" fill="#0A0A0A" stroke="#262626"/>
+    <circle cx="52" cy="230" r="11" fill="#FF6B00" fill-opacity="0.16" stroke="#FF6B00" stroke-width="1.5"/>
+    <path d="M47 230l3.2 3.2 6.8-6.8" stroke="#FF6B00" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="76" y="235" fill="#FFFFFF" font-size="14" font-weight="700">Services with Clear Descriptions</text>
+    <text x="492" y="235" text-anchor="end" fill="#B3B3B3" font-size="12" font-weight="600">Added</text>
+
+    <!-- Row 3 -->
+    <rect x="24" y="264" width="492" height="48" rx="12" fill="#0A0A0A" stroke="#262626"/>
+    <circle cx="52" cy="288" r="11" fill="#FF6B00" fill-opacity="0.16" stroke="#FF6B00" stroke-width="1.5"/>
+    <path d="M47 288l3.2 3.2 6.8-6.8" stroke="#FF6B00" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="76" y="293" fill="#FFFFFF" font-size="14" font-weight="700">Opening Hours &amp; Holiday Hours</text>
+    <text x="492" y="293" text-anchor="end" fill="#B3B3B3" font-size="12" font-weight="600">Set</text>
+
+    <!-- Row 4 -->
+    <rect x="24" y="322" width="492" height="48" rx="12" fill="#0A0A0A" stroke="#262626"/>
+    <circle cx="52" cy="346" r="11" fill="#FF6B00" fill-opacity="0.16" stroke="#FF6B00" stroke-width="1.5"/>
+    <path d="M47 346l3.2 3.2 6.8-6.8" stroke="#FF6B00" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="76" y="351" fill="#FFFFFF" font-size="14" font-weight="700">Photos, Logo, Posts &amp; Products</text>
+    <text x="492" y="351" text-anchor="end" fill="#B3B3B3" font-size="12" font-weight="600">Live</text>
+
+    <!-- Bottom Highlight Strip -->
+    <rect x="24" y="384" width="492" height="32" rx="16" fill="#FF6B00" fill-opacity="0.10" stroke="#FF6B00" stroke-opacity="0.35"/>
+    <text x="270" y="405" text-anchor="middle" fill="#FF6B00" font-size="12" font-weight="700" letter-spacing="0.03em">CORRECT DETAILS ON GOOGLE SEARCH &amp; GOOGLE MAPS</text>
+  </g>
+</svg>

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 440" fill="none" role="img" aria-label="Technical SEO checklist showing indexing, sitemap, page speed, mobile view, broken links, robots.txt, canonical tags, and schema markup">
+  <!-- Outer Card -->
+  <rect x="0.5" y="0.5" width="539" height="439" rx="20" fill="#141414" stroke="#262626"/>
+
+  <!-- Header Bar -->
+  <rect x="24" y="24" width="492" height="64" rx="14" fill="#0A0A0A" stroke="#262626"/>
+  <rect x="42" y="39" width="34" height="34" rx="10" fill="#FF6B00" fill-opacity="0.16" stroke="#FF6B00" stroke-opacity="0.5"/>
+  <g stroke="#FF6B00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="m54 51-5 5 5 5"/>
+    <path d="m64 51 5 5-5 5"/>
+  </g>
+  <text x="90" y="54" fill="#FFFFFF" font-family="'Plus Jakarta Sans', Inter, system-ui, sans-serif" font-size="16" font-weight="800">Technical SEO Health Check</text>
+  <text x="90" y="71" fill="#B3B3B3" font-family="'Plus Jakarta Sans', Inter, system-ui, sans-serif" font-size="12" font-weight="500">Clean foundation for Google Search</text>
+  <rect x="394" y="42" width="106" height="28" rx="14" fill="#FF6B00"/>
+  <text x="447" y="60" text-anchor="middle" fill="#FFFFFF" font-family="'Plus Jakarta Sans', Inter, system-ui, sans-serif" font-size="10.5" font-weight="800" letter-spacing="0.04em">CHECKED</text>
+
+  <!-- Two-Column Grid of Technical Checks -->
+  <g font-family="'Plus Jakarta Sans', Inter, system-ui, sans-serif">
+    <!-- Row 1 Left -->
+    <rect x="24" y="106" width="238" height="80" rx="14" fill="#0A0A0A" stroke="#FF6B00" stroke-width="1.2"/>
+    <circle cx="50" cy="134" r="10" fill="#FF6B00" fill-opacity="0.16" stroke="#FF6B00" stroke-width="1.4"/>
+    <path d="M45.5 134l3 3 6-6" stroke="#FF6B00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="70" y="139" fill="#FFFFFF" font-size="13.5" font-weight="700">Indexing &amp; Sitemap</text>
+    <text x="42" y="166" fill="#B3B3B3" font-size="11.5" font-weight="500">Pages open to Google crawl</text>
+
+    <!-- Row 1 Right -->
+    <rect x="278" y="106" width="238" height="80" rx="14" fill="#0A0A0A" stroke="#262626"/>
+    <circle cx="304" cy="134" r="10" fill="#FF6B00" fill-opacity="0.16" stroke="#FF6B00" stroke-width="1.4"/>
+    <path d="M299.5 134l3 3 6-6" stroke="#FF6B00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="324" y="139" fill="#FFFFFF" font-size="13.5" font-weight="700">Speed &amp; Mobile</text>
+    <text x="296" y="166" fill="#B3B3B3" font-size="11.5" font-weight="500">Fast loading on phone screens</text>
+
+    <!-- Row 2 Left -->
+    <rect x="24" y="200" width="238" height="80" rx="14" fill="#0A0A0A" stroke="#262626"/>
+    <circle cx="50" cy="228" r="10" fill="#FF6B00" fill-opacity="0.16" stroke="#FF6B00" stroke-width="1.4"/>
+    <path d="M45.5 228l3 3 6-6" stroke="#FF6B00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="70" y="233" fill="#FFFFFF" font-size="13.5" font-weight="700">Links &amp; 404 Errors</text>
+    <text x="42" y="260" fill="#B3B3B3" font-size="11.5" font-weight="500">Broken paths found &amp; fixed</text>
+
+    <!-- Row 2 Right -->
+    <rect x="278" y="200" width="238" height="80" rx="14" fill="#0A0A0A" stroke="#262626"/>
+    <circle cx="304" cy="228" r="10" fill="#FF6B00" fill-opacity="0.16" stroke="#FF6B00" stroke-width="1.4"/>
+    <path d="M299.5 228l3 3 6-6" stroke="#FF6B00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="324" y="233" fill="#FFFFFF" font-size="13.5" font-weight="700">Robots &amp; Canonical</text>
+    <text x="296" y="260" fill="#B3B3B3" font-size="11.5" font-weight="500">Clean crawl &amp; main page URLs</text>
+
+    <!-- Row 3 Full Width: Schema Markup -->
+    <rect x="24" y="294" width="492" height="74" rx="14" fill="#0A0A0A" stroke="#262626"/>
+    <rect x="42" y="313" width="76" height="36" rx="8" fill="#FF6B00" fill-opacity="0.14" stroke="#FF6B00" stroke-opacity="0.4"/>
+    <text x="80" y="335" text-anchor="middle" fill="#FF6B00" font-size="11.5" font-weight="800">&lt;/&gt;</text>
+    <text x="134" y="328" fill="#FFFFFF" font-size="14" font-weight="700">Schema Markup Added</text>
+    <text x="134" y="346" fill="#B3B3B3" font-size="12" font-weight="500">Structured data that helps Google read your services clearly</text>
+
+    <!-- Bottom Highlight Strip -->
+    <rect x="24" y="384" width="492" height="32" rx="16" fill="#FF6B00" fill-opacity="0.10" stroke="#FF6B00" stroke-opacity="0.35"/>
+    <text x="270" y="404" text-anchor="middle" fill="#FF6B00" font-size="11.5" font-weight="700" letter-spacing="0.03em">CAREFULLY CHECKED FIXES · STEP BY STEP</text>
+  </g>
+</svg>

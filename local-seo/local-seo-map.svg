@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 440" fill="none" role="img" aria-label="Google Search and Google Maps view showing a local business appearing at the top in Multan">
+  <!-- Outer Card -->
+  <rect x="0.5" y="0.5" width="539" height="439" rx="20" fill="#141414" stroke="#262626"/>
+
+  <!-- Map Canvas -->
+  <rect x="24" y="88" width="492" height="224" rx="14" fill="#0A0A0A" stroke="#262626"/>
+
+  <!-- Abstract Map Roads -->
+  <g stroke="#1F1F1F" stroke-width="2">
+    <path d="M24 140H516"/>
+    <path d="M24 204H516"/>
+    <path d="M24 268H516"/>
+    <path d="M108 88V312"/>
+    <path d="M214 88V312"/>
+    <path d="M326 88V312"/>
+    <path d="M432 88V312"/>
+    <path d="M72 312L214 140L368 204L478 88" stroke="#262626" stroke-width="3"/>
+    <path d="M148 88L270 204L402 312" stroke="#262626" stroke-width="3"/>
+  </g>
+
+  <!-- Subtle Orange Coverage Rings around Top Pin Tip -->
+  <circle cx="270" cy="195" r="82" fill="#FF6B00" fill-opacity="0.06"/>
+  <circle cx="270" cy="195" r="52" fill="#FF6B00" fill-opacity="0.12" stroke="#FF6B00" stroke-opacity="0.35" stroke-width="1.5"/>
+
+  <!-- Secondary Muted Competitor Pins -->
+  <g fill="#3A3A3A">
+    <path d="M144 142c-7.7 0-14 6.3-14 14 0 9.6 14 21 14 21s14-11.4 14-21c0-7.7-6.3-14-14-14Zm0 18.5a4.5 4.5 0 1 1 0-9 4.5 4.5 0 0 1 0 9Z"/>
+    <path d="M396 220c-7.7 0-14 6.3-14 14 0 9.6 14 21 14 21s14-11.4 14-21c0-7.7-6.3-14-14-14Zm0 18.5a4.5 4.5 0 1 1 0-9 4.5 4.5 0 0 1 0 9Z"/>
+    <path d="M412 128c-6.6 0-12 5.4-12 12 0 8.2 12 18 12 18s12-9.8 12-18c0-6.6-5.4-12-12-12Zm0 15.8a3.8 3.8 0 1 1 0-7.6 3.8 3.8 0 0 1 0 7.6Z"/>
+    <path d="M132 238c-6.6 0-12 5.4-12 12 0 8.2 12 18 12 18s12-9.8 12-18c0-6.6-5.4-12-12-12Zm0 15.8a3.8 3.8 0 1 1 0-7.6 3.8 3.8 0 0 1 0 7.6Z"/>
+  </g>
+
+  <!-- Hero Orange Map Pin (Matches RankPro SEO Pin Shape) -->
+  <g transform="translate(238, 134)">
+    <path d="M32 3C18.193 3 7 14.193 7 28c0 16.4 20.6 31.3 23.6 33.4a2.4 2.4 0 0 0 2.8 0C36.4 59.3 57 44.4 57 28 57 14.193 45.807 3 32 3Z" fill="#FF6B00"/>
+    <circle cx="32" cy="28" r="10.5" fill="#FFFFFF"/>
+  </g>
+
+  <!-- City Label Pill -->
+  <rect x="218" y="218" width="104" height="28" rx="14" fill="#141414" stroke="#FF6B00" stroke-width="1.2"/>
+  <text x="270" y="236" text-anchor="middle" fill="#FFFFFF" font-family="'Plus Jakarta Sans', Inter, system-ui, sans-serif" font-size="12" font-weight="700" letter-spacing="0.02em">MULTAN</text>
+
+  <!-- Search Bar -->
+  <rect x="24" y="24" width="492" height="48" rx="24" fill="#0A0A0A" stroke="#262626"/>
+  <circle cx="52" cy="48" r="8" stroke="#FF6B00" stroke-width="2.4"/>
+  <path d="M58 54L64 60" stroke="#FF6B00" stroke-width="2.4" stroke-linecap="round"/>
+  <text x="78" y="53" fill="#FFFFFF" font-family="'Plus Jakarta Sans', Inter, system-ui, sans-serif" font-size="15" font-weight="600">"business near me"</text>
+  <rect x="404" y="34" width="98" height="28" rx="14" fill="#FF6B00" fill-opacity="0.14"/>
+  <text x="453" y="52" text-anchor="middle" fill="#FF6B00" font-family="'Plus Jakarta Sans', Inter, system-ui, sans-serif" font-size="11" font-weight="700" letter-spacing="0.04em">GOOGLE MAPS</text>
+
+  <!-- Top Result Highlight Card -->
+  <rect x="24" y="330" width="492" height="84" rx="14" fill="#0A0A0A" stroke="#FF6B00" stroke-width="1.5"/>
+  <rect x="42" y="348" width="46" height="46" rx="12" fill="#FF6B00" fill-opacity="0.14" stroke="#FF6B00" stroke-opacity="0.4"/>
+  <path d="M65 359c-5.5 0-10 4.5-10 10 0 6.8 10 15 10 15s10-8.2 10-15c0-5.5-4.5-10-10-10Zm0 13.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4Z" fill="#FF6B00"/>
+
+  <text x="104" y="368" fill="#FFFFFF" font-family="'Plus Jakarta Sans', Inter, system-ui, sans-serif" font-size="16" font-weight="800">Your Local Business</text>
+  <text x="104" y="388" fill="#B3B3B3" font-family="'Plus Jakarta Sans', Inter, system-ui, sans-serif" font-size="13" font-weight="500">Shown at the top in local search</text>
+
+  <rect x="394" y="357" width="104" height="30" rx="15" fill="#FF6B00"/>
+  <text x="446" y="376" text-anchor="middle" fill="#FFFFFF" font-family="'Plus Jakarta Sans', Inter, system-ui, sans-serif" font-size="11" font-weight="800" letter-spacing="0.04em">TOP RESULT</text>
+</svg>

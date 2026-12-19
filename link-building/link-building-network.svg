@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 440" fill="none" role="img" aria-label="Diagram showing relevant websites, local business listings, guest content, and industry guides linking safely to your website">
+  <!-- Outer Card -->
+  <rect x="0.5" y="0.5" width="539" height="439" rx="20" fill="#141414" stroke="#262626"/>
+
+  <!-- Top Label -->
+  <rect x="24" y="24" width="492" height="48" rx="14" fill="#0A0A0A" stroke="#262626"/>
+  <text x="44" y="53" fill="#FFFFFF" font-family="'Plus Jakarta Sans', Inter, system-ui, sans-serif" font-size="14.5" font-weight="800">Quality Backlink Network</text>
+  <rect x="372" y="34" width="128" height="28" rx="14" fill="#FF6B00"/>
+  <text x="436" y="52" text-anchor="middle" fill="#FFFFFF" font-family="'Plus Jakarta Sans', Inter, system-ui, sans-serif" font-size="10.5" font-weight="800" letter-spacing="0.04em">SAFE WHITE-HAT</text>
+
+  <!-- Connecting Lines (Orange Bezier Links pointing to Central Node) -->
+  <g stroke="#FF6B00" stroke-width="2" stroke-opacity="0.7" fill="none">
+    <path d="M168 136C210 136 205 224 236 224"/>
+    <path d="M372 136C330 136 335 224 304 224"/>
+    <path d="M168 312C210 312 205 224 236 224"/>
+    <path d="M372 312C330 312 335 224 304 224"/>
+  </g>
+  <!-- Subtle Orange Glow Behind Center -->
+  <circle cx="270" cy="224" r="68" fill="#FF6B00" fill-opacity="0.10"/>
+
+  <!-- Source Node Cards -->
+  <g font-family="'Plus Jakarta Sans', Inter, system-ui, sans-serif">
+    <!-- Top Left -->
+    <rect x="24" y="102" width="144" height="68" rx="14" fill="#0A0A0A" stroke="#262626"/>
+    <circle cx="48" cy="126" r="6" fill="#FF6B00"/>
+    <text x="40" y="149" fill="#FFFFFF" font-size="13" font-weight="700">Relevant Site</text>
+    <text x="40" y="162" fill="#B3B3B3" font-size="10.5" font-weight="500">Same topic &amp; niche</text>
+
+    <!-- Top Right -->
+    <rect x="372" y="102" width="144" height="68" rx="14" fill="#0A0A0A" stroke="#262626"/>
+    <circle cx="396" cy="126" r="6" fill="#FF6B00"/>
+    <text x="388" y="149" fill="#FFFFFF" font-size="13" font-weight="700">Local Listing</text>
+    <text x="388" y="162" fill="#B3B3B3" font-size="10.5" font-weight="500">Trusted directories</text>
+
+    <!-- Bottom Left -->
+    <rect x="24" y="278" width="144" height="68" rx="14" fill="#0A0A0A" stroke="#262626"/>
+    <circle cx="48" cy="302" r="6" fill="#FF6B00"/>
+    <text x="40" y="325" fill="#FFFFFF" font-size="13" font-weight="700">Guest Content</text>
+    <text x="40" y="338" fill="#B3B3B3" font-size="10.5" font-weight="500">Helpful articles</text>
+
+    <!-- Bottom Right -->
+    <rect x="372" y="278" width="144" height="68" rx="14" fill="#0A0A0A" stroke="#262626"/>
+    <circle cx="396" cy="302" r="6" fill="#FF6B00"/>
+    <text x="388" y="325" fill="#FFFFFF" font-size="13" font-weight="700">Business Guide</text>
+    <text x="388" y="338" fill="#B3B3B3" font-size="10.5" font-weight="500">Real references</text>
+
+    <!-- Center Hub: Your Website -->
+    <rect x="200" y="182" width="140" height="84" rx="18" fill="#0A0A0A" stroke="#FF6B00" stroke-width="2"/>
+    <rect x="252" y="198" width="36" height="36" rx="10" fill="#FF6B00"/>
+    <g stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <path d="M266 220a4 4 0 0 0 5.66 0l2.83-2.83a4 4 0 0 0-5.66-5.66l-1.4 1.4"/>
+      <path d="M274 212a4 4 0 0 0-5.66 0l-2.83 2.83a4 4 0 0 0 5.66 5.66l1.4-1.4"/>
+    </g>
+    <text x="270" y="252" text-anchor="middle" fill="#FFFFFF" font-size="13" font-weight="800">Your Website</text>
+
+    <!-- Bottom Highlight Strip -->
+    <rect x="24" y="384" width="492" height="32" rx="16" fill="#FF6B00" fill-opacity="0.10" stroke="#FF6B00" stroke-opacity="0.35"/>
+    <text x="270" y="404" text-anchor="middle" fill="#FF6B00" font-size="11.5" font-weight="700" letter-spacing="0.03em">RELEVANT LINKS ONLY · NO SPAMMY SHORTCUTS</text>
+  </g>
+</svg>
